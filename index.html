@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swag Labs QA - Proyecto Pruebas de Software</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PANTALLA DE LOGIN -->
+  <section id="login-section" class="login-wrapper">
+    <div class="login-logo">Swag Labs <span>QA</span></div>
+    <div class="login-box">
+      <form id="login-form">
+        <input type="text" id="username" placeholder="Username (ej. standard_user)" autocomplete="off">
+        <input type="password" id="password" placeholder="Password (ej. secret_sauce)">
+        <div id="login-error" class="error-msg hidden"></div>
+        <button type="submit" id="login-button" class="btn-primary">Login</button>
+      </form>
+      <div class="credentials-hint">
+        <strong>Usuario válido:</strong> standard_user<br>
+        <strong>Contraseña:</strong> secret_sauce
+      </div>
+    </div>
+  </section>
+
+  <!-- PANTALLA PRINCIPAL (INVENTARIO + CRUD) -->
+  <section id="app-section" class="hidden">
+    <header class="topbar">
+      <div class="brand">Swag Labs <span>QA Store</span></div>
+      <div class="user-actions">
+        <span id="welcome-user"></span>
+        <button id="logout-button" class="btn-secondary">Logout</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="header-bar">
+        <h2>Gestión de Productos (CRUD)</h2>
+        <button id="btn-open-form" class="btn-primary">+ Nuevo Producto</button>
+      </div>
+
+      <!-- FORMULARIO CREAR / EDITAR -->
+      <div id="crud-panel" class="crud-card hidden">
+        <h3 id="form-title">Registrar Producto</h3>
+        <form id="product-form">
+          <input type="hidden" id="prod-id">
+          <div class="form-grid">
+            <div>
+              <label for="prod-nombre">Nombre del producto *</label>
+              <input type="text" id="prod-nombre" placeholder="Ej. Sauce Labs Fleece Jacket">
+            </div>
+            <div>
+              <label for="prod-precio">Precio (USD) *</label>
+              <input type="number" step="0.01" id="prod-precio" placeholder="Ej. 49.99">
+            </div>
+            <div>
+              <label for="prod-stock">Stock *</label>
+              <input type="number" id="prod-stock" placeholder="Ej. 10">
+            </div>
+            <div>
+              <label for="prod-desc">Descripción</label>
+              <input type="text" id="prod-desc" placeholder="Breve descripción">
+            </div>
+          </div>
+          <div id="crud-error" class="error-msg hidden"></div>
+          <div class="form-actions">
+            <button type="submit" id="btn-save-product" class="btn-primary">Guardar</button>
+            <button type="button" id="btn-cancel-form" class="btn-secondary">Cancelar</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- LISTA DE PRODUCTOS ESTILO SAUCE DEMO -->
+      <div id="products-grid" class="products-grid"></div>
+    </main>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

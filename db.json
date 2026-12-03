@@ -1,0 +1,74 @@
+{
+  "productos": [
+    {
+      "id": "1",
+      "nombre": "Sauce Labs Backpack",
+      "precio": 29.99,
+      "stock": 15,
+      "descripcion": "Mochila resistente ideal para laptop y uso diario."
+    },
+    {
+      "id": "2",
+      "nombre": "Sauce Labs Bike Light",
+      "precio": 9.99,
+      "stock": 30,
+      "descripcion": "Luz LED recargable con múltiples modos."
+    },
+    {
+      "id": "3",
+      "nombre": "Sauce Labs Bolt T-Shirt",
+      "precio": 15.99,
+      "stock": 20,
+      "descripcion": "Polo de algodón 100% con logo estampado."
+    },
+    {
+      "nombre": "Sauce Labs Mug",
+      "precio": 12.5,
+      "stock": 10,
+      "descripcion": "Taza térmica para pruebas QA",
+      "id": "L82qXP6jGFk"
+    },
+    {
+      "nombre": "Producto Limite Minimo",
+      "precio": 0.01,
+      "stock": 0,
+      "descripcion": "Prueba valor límite mínimo",
+      "id": "982jdFFQIWw"
+    },
+    {
+      "nombre": "Producto Limite Maximo",
+      "precio": 10000,
+      "stock": 500,
+      "descripcion": "Prueba valor límite máximo",
+      "id": "BBTrnEB5Oo0"
+    },
+    {
+      "nombre": "Sauce Labs API Hoodie",
+      "precio": 39.99,
+      "stock": 12,
+      "descripcion": "Creada desde Postman en Fase 2",
+      "id": "dJHJnwYGn5s"
+    },
+    {
+      "nombre": "Selenium IDE Mug",
+      "precio": 14.99,
+      "stock": 8,
+      "descripcion": "Flujo grabado",
+      "id": "CE79xfZS5zA"
+    },
+    {
+      "nombre": "Sauce Labs WebDriver Cap",
+      "precio": 19.99,
+      "stock": 15,
+      "descripcion": "Creado con WebDriverWait",
+      "id": "tOutrvFitus"
+    },
+    {
+      "nombre": "Bug PowerShell",
+      "precio": -50,
+      "stock": 9999,
+      "id": "4uVjfcUiFh4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
